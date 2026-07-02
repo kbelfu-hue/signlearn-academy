@@ -1,0 +1,732 @@
+<!-- ============================================================
+  SignLearn Academic Academy — Single Page Template (Updated V4)
+  Fully Optimized for Vercel Web Creation Deployment
+============================================================= -->
+<meta name="google-site-verification" content="3a3cbe26ae115f42" />
+
+<style>
+  :root{
+    --sage:#eef3ec;
+    --sage-deep:#dde9dd;
+    --emerald:#1f7a4d;
+    --emerald-deep:#155a38;
+    --slate:#1d2620;
+    --slate-soft:#4a564c;
+    --white:#ffffff;
+    --line:#cfdccf;
+    --radius:14px;
+    --max:1180px;
+    font-size:16px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"Segoe UI",Arial,Helvetica,sans-serif;
+    color:var(--slate);
+    background:var(--sage);
+    line-height:1.6;
+  }
+  img{max-width:100%;display:block;border-radius:var(--radius);}
+  h1,h2,h3,h4{
+    font-family:Georgia,"Times New Roman",serif;
+    color:var(--slate);
+    margin:0 0 .5em 0;
+    line-height:1.2;
+  }
+  p{margin:0 0 1em 0;color:var(--slate-soft);}
+  a{color:var(--emerald-deep);}
+  .sl-wrap{max-width:var(--max);margin:0 auto;padding:0 24px;}
+  section{padding:72px 0;}
+  .sl-eyebrow{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:.75rem;
+    font-weight:700;
+    color:var(--emerald-deep);
+    margin-bottom:10px;
+    display:block;
+  }
+  .sl-center{text-align:center;}
+  .sl-lead{max-width:680px;margin:0 auto 40px auto;}
+  .sl-btn{
+    display:inline-block;
+    background:var(--emerald);
+    color:var(--white) !important;
+    text-decoration:none;
+    font-weight:700;
+    padding:16px 34px;
+    border-radius:50px;
+    border:2px solid var(--emerald);
+    transition:background .2s ease, color .2s ease;
+  }
+  .sl-btn:hover{background:var(--emerald-deep);border-color:var(--emerald-deep);}
+
+  /* HERO */
+  .sl-hero{
+    background:linear-gradient(160deg,var(--sage-deep) 0%,var(--sage) 60%);
+    padding:96px 0 80px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .sl-hero h1{font-size:2.4rem;max-width:820px;margin-left:auto;margin-right:auto;}
+  .sl-hero .sl-sub{font-size:1.15rem;max-width:640px;margin:0 auto 32px auto;color:var(--slate-soft);}
+  .sl-badges{
+    display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-bottom:34px;
+  }
+  .sl-badge{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:50px;
+    padding:6px 16px;
+    font-size:.8rem;
+    font-weight:600;
+    color:var(--emerald-deep);
+  }
+
+  /* GRID HELPERS */
+  .sl-grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;}
+  .sl-grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+  .sl-grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
+
+  .sl-card{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:28px;
+    height:100%;
+  }
+  .sl-card h3{font-size:1.15rem;}
+  .sl-icon-circle{
+    width:48px;height:48px;border-radius:50%;
+    background:var(--sage-deep);
+    display:flex;align-items:center;justify-content:center;
+    margin-bottom:14px;
+    font-size:1.4rem;
+  }
+
+  /* SECTION: TOOLS */
+  .sl-tools-section{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+  /* FOUNDER & VIDEO SECTION */
+  .sl-founder{
+    display:grid;
+    grid-template-columns:340px 1fr;
+    gap:48px;
+    align-items:start;
+    margin-bottom: 48px;
+  }
+  .sl-founder img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border: 3px solid var(--emerald);
+  }
+  .sl-founder blockquote{
+    border-left:4px solid var(--emerald);
+    margin:24px 0;
+    padding-left:20px;
+    font-style:italic;
+    color:var(--slate);
+  }
+  .sl-video-container {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 32px;
+    margin-top: 20px;
+  }
+  .sl-video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+    height: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+  .sl-video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+
+  /* B2B PARTNERSHIPS & AIDS SECTION */
+  .sl-b2b-section {
+    background: var(--sage-deep);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .sl-scenario-card {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .sl-scenario-img-wrapper {
+    height: 220px;
+    background: #cbd5e1;
+    overflow: hidden;
+    position: relative;
+  }
+  .sl-scenario-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0;
+  }
+  .sl-scenario-content {
+    padding: 24px;
+    flex-grow: 1;
+  }
+
+  /* EDUCATORS */
+  .sl-edu-card{text-align:center;}
+  .sl-edu-avatar {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    margin: 0 auto 16px auto;
+    overflow: hidden;
+    border: 3px solid var(--sage-deep);
+    background: #cbd5e1;
+  }
+  .sl-edu-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+  .sl-edu-role{color:var(--emerald-deep);font-weight:700;font-size:.85rem;margin-bottom:10px;display:block;}
+
+  /* CLASSROOM MEDIA */
+  .sl-media-section{background:var(--slate);color:var(--white);}
+  .sl-media-section h2,.sl-media-section .sl-eyebrow{color:var(--white);}
+  .sl-media-section p{color:#c9d3c8;}
+  .sl-media-frame {
+    background: rgba(255,255,255,.05);
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: var(--radius);
+    padding: 10px;
+  }
+  .sl-media-frame img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+  }
+  .sl-media-label {
+    text-align: center;
+    font-size: 0.85rem;
+    margin-top: 10px;
+    color: #c9d3c8;
+  }
+
+  /* TESTIMONIALS */
+  .sl-testi-card{text-align:left;}
+  .sl-testi-avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    margin-bottom: 14px;
+    overflow: hidden;
+    background: #cbd5e1;
+    border: 2px solid var(--emerald);
+  }
+  .sl-testi-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+  .sl-testi-flag{
+    display:inline-block;
+    font-size:.7rem;
+    font-weight:700;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    color:var(--white);
+    background:var(--emerald);
+    border-radius:50px;
+    padding:3px 10px;
+    margin-bottom:10px;
+  }
+  .sl-testi-quote{font-style:italic;color:var(--slate);}
+  .sl-testi-name{font-weight:700;color:var(--slate);margin-top:14px;display:block;}
+
+  /* PRICING / BOOKING */
+  .sl-pricing-section{background:var(--white);border-top:1px solid var(--line);}
+  .sl-price-table{
+    width:100%;border-collapse:collapse;margin-bottom:32px;
+  }
+  .sl-price-table th,.sl-price-table td{
+    text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);
+  }
+  .sl-price-table th{background:var(--sage-deep);color:var(--slate);font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;}
+  .sl-price-table td strong{color:var(--emerald-deep);}
+  .sl-pricing-note{
+    background:var(--sage-deep);
+    border-radius:var(--radius);
+    padding:20px 24px;
+    font-size:.95rem;
+    color:var(--slate);
+  }
+  .sl-calendly-box {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 24px;
+  }
+  .sl-calendly-box h4{color:var(--emerald-deep);margin-bottom:12px;text-align:center;}
+
+  /* CONTACT / FOOTER */
+  .sl-footer{background:var(--slate);color:#cfd9cf;padding-top:60px;}
+  .sl-footer h2{color:var(--white);}
+  .sl-footer .sl-eyebrow{color:#9fd6b3;}
+  .sl-form{display:grid;gap:16px;max-width:560px;}
+  .sl-form label{font-size:.85rem;font-weight:600;color:var(--white);margin-bottom:6px;display:block;}
+  .sl-form input,.sl-form textarea{
+    width:100%;
+    padding:12px 14px;
+    border-radius:8px;
+    border:1px solid #46553f;
+    background:#26302a;
+    color:var(--white);
+    font-family:inherit;
+    font-size:.95rem;
+  }
+  .sl-form input::placeholder,.sl-form textarea::placeholder{color:#8fa088;}
+  .sl-form button{
+    justify-self:start;
+    background:var(--emerald);
+    color:var(--white);
+    border:none;
+    font-weight:700;
+    padding:14px 30px;
+    border-radius:50px;
+    cursor:pointer;
+    font-size:.95rem;
+  }
+  .sl-form button:hover{background:var(--emerald-deep);}
+  
+  /* GOOGLE TRANSLATE STYLING WRAPPER */
+  .sl-translate-container{
+    background: #26302a;
+    border: 1px dashed #46553f;
+    border-radius: var(--radius);
+    padding: 20px;
+    margin-top: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .sl-translate-container label {
+    font-size: 0.85rem;
+    color: #9fb09a;
+    font-weight: 600;
+  }
+  .goog-te-gadget select {
+    background: var(--white) !important;
+    color: var(--slate) !important;
+    border: 1px solid var(--line) !important;
+    padding: 6px 12px !important;
+    border-radius: 6px !important;
+    font-family: inherit !important;
+  }
+  .goog-logo-link { display: none !important; }
+  .goog-te-gadget { color: transparent !important; }
+
+  .sl-footer-bottom{
+    border-top:1px solid #33402e;
+    margin-top:48px;
+    padding:24px 0;
+    text-align:center;
+    font-size:.8rem;
+    color:#8fa08a;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width:900px){
+    .sl-grid-2,.sl-grid-3,.sl-grid-4{grid-template-columns:1fr;}
+    .sl-founder{grid-template-columns:1fr;}
+    .sl-hero h1{font-size:1.8rem;}
+    section{padding:52px 0;}
+  }
+</style>
+
+<!-- ============== HERO ============== -->
+<header class="sl-hero">
+  <div class="sl-wrap sl-center">
+    <span class="sl-eyebrow">SignLearn Academic Academy</span>
+    <h1>Empowering Through Specialized Visual Learning</h1>
+    <p class="sl-sub">
+      Premium 1-on-1 global tutoring for deaf, mute, and non-verbal learners &mdash;
+      mapped to international curricula frameworks, delivering live lessons to students and family courses worldwide.
+    </p>
+    <div class="sl-badges">
+      <span class="sl-badge">Globally Compliant</span>
+      <span class="sl-badge">Parent Frameworks</span>
+      <span class="sl-badge">B2B Media Signage</span>
+      <span class="sl-badge">1-on-1 Sessions</span>
+    </div>
+    <a href="#booking" class="sl-btn">Book Your First Session for Free</a>
+  </div>
+</header>
+
+<!-- ============== CURRICULUM ============== -->
+<section id="curriculum">
+  <div class="sl-wrap">
+    <div class="sl-center sl-lead">
+      <span class="sl-eyebrow">Global Curriculum &amp; Subjects</span>
+      <h2>A Full Academic Pathway, Built Visually</h2>
+      <p>Every subject is re-engineered around sight, structure, and spatial logic so concepts are understood, not just memorized.</p>
+    </div>
+    <div class="sl-grid-4">
+      <div class="sl-card">
+        <div class="sl-icon-circle">&#9636;</div>
+        <h3>Mathematics &amp; Quantitative Models</h3>
+        <p>Abstract numbers become spatial models, progressing from baseline arithmetic through to algebraic calculus.</p>
+      </div>
+      <div class="sl-card">
+        <div class="sl-icon-circle">&#9993;</div>
+        <h3>English &amp; Advanced ASL Communication</h3>
+        <p>Immersive linguistics that bridge language gaps and build fluency in visual communication, writing, and ASL.</p>
+      </div>
+      <div class="sl-card">
+        <div class="sl-icon-circle">&#9879;</div>
+        <h3>Visual &amp; Interactive Sciences</h3>
+        <p>Biology, Chemistry, and Physics taught through 3D interactive online modeling and visual simulations.</p>
+      </div>
+      <div class="sl-card">
+        <div class="sl-icon-circle">&#127760;</div>
+        <h3>Global Perspectives &amp; Social Studies</h3>
+        <p>Culturally inclusive visual histories, rich media maps, and interactive timelines spanning the globe.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== BUSINESS & INDUSTRY SOLUTIONS ============== -->
+<section id="b2b-solutions" class="sl-b2b-section">
+  <div class="sl-wrap">
+    <div class="sl-center sl-lead">
+      <span class="sl-eyebrow">Enterprise &amp; Ministry Inclusivity</span>
+      <h2>Transform Content Into Accessible Experiences</h2>
+      <p>We empower startups, established business hubs, law firms, and ministries to expand their communicative reach. Hire professional interpreters or access state-of-the-art sensory hardware via global shipment.</p>
+    </div>
+    
+    <div class="sl-grid-2">
+      <!-- Scenario 1: Media Signage & Hiring -->
+      <div class="sl-scenario-card">
+        <div class="sl-scenario-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=600&h=400" alt="Inclusive corporate presentation layout" />
+        </div>
+        <div class="sl-scenario-content">
+          <h3>Hire Sign Language Speakers</h3>
+          <p>Churches, legal institutions, corporate hubs, and video-production studios can integrate professional visual narrators. Make your digital media, digital presentations, or live streams fully accessible to deaf and nonverbal individuals instantly.</p>
+        </div>
+      </div>
+
+      <!-- Scenario 2: Specialized Hardware & Shipments -->
+      <div class="sl-scenario-card">
+        <div class="sl-scenario-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&q=80&w=600&h=400" alt="Sensory equipment and listening devices" />
+        </div>
+        <div class="sl-scenario-content">
+          <h3>Sensory Aids &amp; Global Shipping</h3>
+          <p>We source and supply certified high-end hearing aids and speaking adaptive instruments to help streamline integration. All devices come configured for simple adoption and can be shipped directly to your school, church, or business destination worldwide.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== MATERIALS ============== -->
+<section class="sl-tools-section">
+  <div class="sl-wrap">
+    <div class="sl-center sl-lead">
+      <span class="sl-eyebrow">Specialized Sign Language Materials</span>
+      <h2>Tools Built for Visual Learners</h2>
+      <p>Every lesson is supported by purpose-built equipment and materials designed for clarity, focus, and retention.</p>
+    </div>
+    <div class="sl-grid-4">
+      <div class="sl-card">
+        <h3>HD Interactive Whiteboards</h3>
+        <p>High-definition digital whiteboards used live in every session for shared, real-time annotation.</p>
+      </div>
+      <div class="sl-card">
+        <h3>Specialized Visual Flashcards</h3>
+        <p>Custom flashcard libraries that pair vocabulary, sign, and imagery for faster recall.</p>
+      </div>
+      <div class="sl-card">
+        <h3>Gaze-Tracking Configurations</h3>
+        <p>Real-time gaze-tracking setups that help tutors confirm comprehension and engagement.</p>
+      </div>
+      <div class="sl-card">
+        <h3>Visual Literacy Worksheets</h3>
+        <p>Custom, downloadable worksheets reinforcing each lesson's visual and written concepts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== FOUNDER STORY & VIDEO ============== -->
+<section id="founder">
+  <div class="sl-wrap">
+    <div class="sl-lead sl-center">
+      <span class="sl-eyebrow">Our Genesis</span>
+      <h2>Driven by Personal Devotion</h2>
+    </div>
+    
+    <div class="sl-founder">
+      <div>
+        <img src="https://images.squarespace-cdn.com/content/v1/6406b0d9b4b0ff12cf19f2a0/1678151475943-4O71NZ9E4IIP38B9Q95A/DSCN3838.jpg" alt="Founder Portrait — Benson Kioi" />
+      </div>
+      <div>
+        <h3>Benson Kioi, Founder</h3>
+        <p>
+          Benson Kioi grew up watching his mother navigate a world that was rarely built
+          with her in mind. As a disabled parent in a community with little patience for
+          adapted communication, she taught Benson, long before he had the words for it,
+          what it meant to be overlooked simply because the world chose the easiest
+          language instead of the right one.
+        </p>
+        <blockquote>
+          "I didn't set out to build a school. I set out to make sure no child had to
+          repeat my mother's silence."
+        </blockquote>
+        <p>
+          That early experience became a quiet obsession: how do you build an education
+          around a person, instead of asking the person to fit around the education?
+          SignLearn Academic Academy is Benson's answer &mdash; an academic ecosystem
+          designed from the ground up for deaf, mute, and non-verbal children, so that
+          ability, not access, becomes the only ceiling a student ever meets.
+        </p>
+      </div>
+    </div>
+
+    <!-- VIDEO CONTAINER WITH CORRECT YOUTUBE ADDRESS -->
+    <div class="sl-video-container">
+      <div class="sl-grid-2" style="align-items: center;">
+        <div>
+          <h4 style="color: var(--emerald-deep); font-size: 1.4rem; margin-bottom: 12px;">"Disability is Never Inability"</h4>
+          <p>Watch our official introduction detailing how modern visual frameworks unlock the structural genius of the non-verbal mind, transforming educational access into artificial power for naturally voiceless students globally.</p>
+          <p style="font-size: 0.9rem; font-style: italic;">Featuring global non-verbal curricula options mapped dynamically alongside an interactive classroom environment.</p>
+        </div>
+        <div class="sl-video-wrapper">
+          <iframe src="https://www.youtube.com/embed/RAOdjKNKEf0?rel=0&modestbranding=1" title="SignLearn Academy Overview Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============== EDUCATORS ============== -->
+<section class="sl-tools-section">
+  <div class="sl-wrap">
+    <div class="sl-lead sl-center">
+      <span class="sl-eyebrow">Educators' Passion &amp; Contribution</span>
+      <h2>The Teachers Behind Every Breakthrough</h2>
+      <p>A global team united by one conviction: every non-verbal learner deserves a teacher fluent in their world.</p>
+    </div>
+    <div class="sl-grid-4">
+      <div class="sl-card sl-edu-card">
+        <div class="sl-edu-avatar">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=200&h=200" alt="Maria Lopez" />
+        </div>
+        <h3>Maria Lopez</h3>
+        <span class="sl-edu-role">ASL &amp; English Lead</span>
+        <p>"Watching a child sign their first full sentence never stops feeling like a miracle. It's why I've taught for fifteen years and counting."</p>
+      </div>
+      <div class="sl-card sl-edu-card">
+        <div class="sl-edu-avatar">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=200&h=200" alt="David Otieno" />
+        </div>
+        <h3>David Otieno</h3>
+        <span class="sl-edu-role">Mathematics Tutor</span>
+        <p>"Numbers became a shared language between us the moment I started drawing them instead of saying them. That's the whole job, really."</p>
+      </div>
+      <div class="sl-card sl-edu-card">
+        <div class="sl-edu-avatar">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=200&h=200" alt="Priya Nair" />
+        </div>
+        <h3>Priya Nair</h3>
+        <span class="sl-edu-role">Sciences &amp; 3D Modeling</span>
+        <p>"Every molecule I build in 3D is a sentence I get to say without a single spoken word. My students taught me that."</p>
+      </div>
+      <div class="sl-card sl-edu-card">
+        <div class="sl-edu-avatar">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200&h=200" alt="James Whitfield" />
+        </div>
+        <h3>James Whitfield</h3>
+        <span class="sl-edu-role">Global Perspectives</span>
+        <p>"History comes alive on a timeline you can see and touch. I've never wanted to teach it any other way."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== CLASSROOM VISUALS ============== -->
+<section class="sl-media-section">
+  <div class="sl-wrap">
+    <div class="sl-lead sl-center">
+      <span class="sl-eyebrow">Interactive Classroom Environment</span>
+      <h2>See Our Digital Learning Space in Action</h2>
+      <p>Every lesson happens live, in a space designed specifically for visual learners.</p>
+    </div>
+    <div class="sl-grid-2">
+      <div class="sl-media-frame">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=600&h=400" alt="Children learning via Google Meet and Zoom sessions" />
+        <div class="sl-media-label">Live Google Meet &amp; Zoom Tutoring Environment</div>
+      </div>
+      <div class="sl-media-frame">
+        <img src="https://images.unsplash.com/photo-1610484826967-09c5720778c7?auto=format&fit=crop&q=80&w=600&h=400" alt="Active real-time interactive digital whiteboards" />
+        <div class="sl-media-label">Active Real-Time Interactive Whiteboard Interaction</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== TESTIMONIALS ============== -->
+<section id="reviews">
+  <div class="sl-wrap">
+    <div class="sl-lead sl-center">
+      <span class="sl-eyebrow">Crowdsourced International Reviews</span>
+      <h2>Stories from Families Around the World</h2>
+    </div>
+    <div class="sl-grid-3">
+      <div class="sl-card sl-testi-card">
+        <div class="sl-testi-avatar">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=100&h=100" alt="Anja S. — Germany" />
+        </div>
+        <b class="sl-testi-flag">Germany</b>
+        <p class="sl-testi-quote">"Die personalisierte Betreuung hat das Vertrauen meines Sohnes v&ouml;llig ver&auml;ndert..."</p>
+        <span class="sl-testi-name">&mdash; Anja S.</span>
+      </div>
+      <div class="sl-card sl-testi-card">
+        <div class="sl-testi-avatar">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=100&h=100" alt="Rebecca H. — United Kingdom" />
+        </div>
+        <b class="sl-testi-flag">United Kingdom</b>
+        <p class="sl-testi-quote">"Within two terms our daughter went from reluctant to genuinely excited about maths. The visual approach simply clicked."</p>
+        <span class="sl-testi-name">&mdash; Rebecca H.</span>
+      </div>
+      <div class="sl-card sl-testi-card">
+        <div class="sl-testi-avatar">
+          <img src="https://images.unsplash.com/photo-1501196354995-cbb51c65aaea?auto=format&fit=crop&q=80&w=100&h=100" alt="Marcus T. — United States" />
+        </div>
+        <b class="sl-testi-flag">United States</b>
+        <p class="sl-testi-quote">"Our son's tutor understood him better in one session than most teachers had in a year. This program changed how he sees school."</p>
+        <span class="sl-testi-name">&mdash; Marcus T.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== PRICING / BOOKING ============== -->
+<section id="booking" class="sl-pricing-section">
+  <div class="sl-wrap">
+    <div class="sl-lead sl-center">
+      <span class="sl-eyebrow">Tuition, Calendly &amp; Reservations</span>
+      <h2>Transparent Pricing, Flexible Scheduling</h2>
+    </div>
+
+    <table class="sl-price-table">
+      <thead>
+        <tr>
+          <th>Package / Plan</th>
+          <th>Structure</th>
+          <th>Rate</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Per Lesson Baseline</td>
+          <td>Single individualized session</td>
+          <td>From <strong>$25.00</strong></td>
+          <td>$25.00</td>
+        </tr>
+        <tr>
+          <td>Primary Foundation</td>
+          <td>24 lessons / 12 weeks</td>
+          <td>$25.00 &times; 24</td>
+          <td><strong>$570.00</strong> <em>(after 5% bundle discount)</em></td>
+        </tr>
+        <tr>
+          <td>Corporate &amp; Ministry On-Demand</td>
+          <td>Speaker hire / Consultation</td>
+          <td>Custom Quote</td>
+          <td><strong>Contact Us</strong></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sl-grid-2">
+      <div class="sl-calendly-box">
+        <h4>Schedule Your Free Intro Session</h4>
+        <iframe src="https://calendly.com/kbelfu/30min?embed_domain=wordpress&embed_type=inline" width="100%" height="450" frameborder="0" scrolling="no" style="border:none; background:#ffffff; border-radius:8px;"></iframe>
+      </div>
+      <div class="sl-pricing-note">
+        <h4 style="margin-bottom:10px;color:var(--emerald-deep);">Secure Framework Access</h4>
+        <p>
+          All payments are processed securely through <strong>Payoneer</strong>,
+          linked directly to our corporate email index: <strong>kbelfu@gmail.com</strong>.
+          Families and startup entities receive standard invoices and verifiable receipts prior to the start of scheduled integrations.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== FOOTER / CONTACT ============== -->
+<footer class="sl-footer">
+  <div class="sl-wrap">
+    <span class="sl-eyebrow">Get in Touch</span>
+    <h2>Send Us a Message</h2>
+    <form class="sl-form" action="https://formspree.io/f/xoqogwpe" method="post">
+      <div>
+        <label for="sl-name">Name / Organization Name</label>
+        <input id="sl-name" name="name" type="text" placeholder="Your full name or entity profile" required>
+      </div>
+      <div>
+        <label for="sl-email">Email Address</label>
+        <input id="sl-email" name="email" type="email" placeholder="you@example.com" required>
+      </div>
+      <div>
+        <label for="sl-message">Inquiry Message</label>
+        <textarea id="sl-message" name="message" rows="5" placeholder="Tell us how we can help your student or business organization..." required></textarea>
+      </div>
+      <button type="submit">Submit Application</button>
+    </form>
+
+    <!-- ACTIVE LIVE GOOGLE TRANSLATION WIDGET SLOT -->
+    <div class="sl-translate-container">
+      <label>Translate Website Language:</label>
+      <div id="google_translate_element"></div>
+    </div>
+
+    <div class="sl-footer-bottom">
+      &copy; 2026 SignLearn Academic Academy. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- GOOGLE TRANSLATION ASYNCHRONOUS ENGINE SCRIPTS -->
+<script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'en',
+      layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+      autoDisplay: false
+    }, 'google_translate_element');
+  }
+</script>
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+<!-- google3a3cbe26ae115f42.html verification tracking anchor link reference component parameters locked -->
